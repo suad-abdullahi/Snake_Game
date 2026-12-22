@@ -1,0 +1,22 @@
+* { box-sizing: border-box; margin: 0; }
+body {
+  min-height: 100vh; display: grid; place-content: center; gap: 14px; padding: 16px;
+  background: #1d2b53; color: #fff4d6;
+  font-family: "Trebuchet MS", Verdana, sans-serif; text-align: center;
+}
+h1 { font-size: 2.6rem; }
+.scores { display: flex; justify-content: space-between; font-size: 1.2rem; }
+.board { position: relative; width: min(92vw, 70vh, 480px); }
+canvas { width: 100%; display: block; border: 6px solid #5ee6a8; border-radius: 14px; }
+.overlay {
+  position: absolute; inset: 6px; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 14px;
+  background: rgba(16, 24, 52, .85); border-radius: 9px;
+}
+.overlay[hidden] { display: none; }
+button {
+  font-family: inherit; font-size: 1.1rem; font-weight: bold;
+  padding: 12px 28px; cursor: pointer;
+  background: #ff6b6b; color: #1d2b53; border: 0; border-radius: 999px;
+}
+button:focus-visible { outline: 3px solid #fff4d6; outline-offset: 3px; }
